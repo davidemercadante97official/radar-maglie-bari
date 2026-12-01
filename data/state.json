@@ -2710,20 +2710,28 @@
    "127552": [
     "Maglia gara Gazzi Bari",
     "https://backend.memorabid.com/media/articles/82192/5d32c66a-35db-48f8-a56a-41dbe3b4253a.jpg?w=600"
+   ],
+   "145449": [
+    "Maglia gara Maniero Bari",
+    "https://backend.memorabid.com/media/articles/95822/e4d0bc08-60fc-4e1c-bc36-010821e7b674.jpg?w=600"
+   ],
+   "127555": [
+    "Maglia gara Cheddira Bari",
+    "https://backend.memorabid.com/media/articles/82195/293fb1d6-e735-4af5-8a9a-17eba393eb4c.jpg?w=600"
    ]
   }
  },
  "initialized": true,
- "last_run": "2026-12-01T16:51:23+00:00",
+ "last_run": "2026-12-01T18:52:01+00:00",
  "vinted": {
-  "cursor": 12
+  "cursor": 14
  },
  "wallapop": {
   "deep_done": true
  },
  "ebay": {
-  "last_call": 1796143883.6046364,
-  "cursor": 4,
+  "last_call": 1796151121.7333765,
+  "cursor": 5,
   "started": true,
   "cat_version": 1
  }
