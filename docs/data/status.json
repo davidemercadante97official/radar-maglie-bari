@@ -1,6 +1,6 @@
 {
- "last_run": "2026-11-30T23:40:11+00:00",
- "seconds": 202.6,
+ "last_run": "2026-12-01T00:43:56+00:00",
+ "seconds": 193.7,
  "new": 0,
  "sent": 0,
  "total": 2250,
@@ -8,92 +8,92 @@
   "ebay": {
    "ok": true,
    "note": "",
-   "at": "2026-11-30T23:40:26+00:00"
+   "at": "2026-12-01T00:44:08+00:00"
   },
   "subito.it": {
    "ok": false,
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.subito.it/annunci-italia/vendita/usato/?q=maglia+bari&order=datedesc",
-   "at": "2026-11-30T23:40:26+00:00"
+   "at": "2026-12-01T00:44:09+00:00"
   },
   "vinted.it": {
-   "ok": true,
-   "note": "",
-   "at": "2026-11-30T23:41:09+00:00"
+   "ok": false,
+   "note": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.vinted.it/catalog?search_text=maglia+bari&order=newest_first&page=1",
+   "at": "2026-12-01T00:44:19+00:00"
   },
   "vinted.fr": {
-   "ok": true,
-   "note": "",
-   "at": "2026-11-30T23:41:11+00:00"
+   "ok": false,
+   "note": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.vinted.fr/catalog?search_text=maillot+bari&order=newest_first&page=1",
+   "at": "2026-12-01T00:44:29+00:00"
   },
   "vinted.de": {
-   "ok": true,
-   "note": "",
-   "at": "2026-11-30T23:41:13+00:00"
+   "ok": false,
+   "note": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.vinted.de/catalog?search_text=bari+trikot&order=newest_first&page=1",
+   "at": "2026-12-01T00:44:39+00:00"
   },
   "vinted.es": {
    "ok": true,
    "note": "",
-   "at": "2026-11-30T23:41:15+00:00"
+   "at": "2026-12-01T00:44:42+00:00"
   },
   "vinted.co.uk": {
    "ok": true,
    "note": "",
-   "at": "2026-11-30T23:41:17+00:00"
+   "at": "2026-12-01T00:44:44+00:00"
   },
   "wallapop": {
    "ok": true,
    "note": "",
-   "at": "2026-11-30T23:41:53+00:00"
+   "at": "2026-12-01T00:45:19+00:00"
   },
   "le7sorelle.it": {
    "ok": true,
    "note": "",
-   "at": "2026-11-30T23:42:03+00:00"
+   "at": "2026-12-01T00:45:29+00:00"
   },
   "first11shirts.com": {
    "ok": true,
    "note": "",
-   "at": "2026-11-30T23:42:12+00:00"
+   "at": "2026-12-01T00:45:37+00:00"
   },
   "cultkits.com": {
    "ok": true,
    "note": "",
-   "at": "2026-11-30T23:42:20+00:00"
+   "at": "2026-12-01T00:45:46+00:00"
   },
   "classicfootballkit.de": {
    "ok": true,
    "note": "",
-   "at": "2026-11-30T23:42:28+00:00"
+   "at": "2026-12-01T00:45:54+00:00"
   },
   "casualfootballshirts.co.uk": {
    "ok": true,
    "note": "",
-   "at": "2026-11-30T23:42:36+00:00"
+   "at": "2026-12-01T00:46:03+00:00"
   },
   "footballworldgs.it": {
    "ok": true,
    "note": "",
-   "at": "2026-11-30T23:42:39+00:00"
+   "at": "2026-12-01T00:46:06+00:00"
   },
   "store.sscalciobari.it": {
    "ok": true,
    "note": "",
-   "at": "2026-11-30T23:42:57+00:00"
+   "at": "2026-12-01T00:46:22+00:00"
   },
   "mws.com": {
-   "ok": true,
-   "note": "0 lotti nuovi controllati",
-   "at": "2026-11-30T23:42:59+00:00"
+   "ok": false,
+   "note": "HTTPError: 410 Client Error: Gone for url: https://mws.com/it/product/abdelhamid-ait-boudlal-P71HwgGlJEa_mpiqWIO5Vg",
+   "at": "2026-12-01T00:46:25+00:00"
   },
   "memorabid.com": {
    "ok": true,
    "note": "",
-   "at": "2026-11-30T23:43:01+00:00"
+   "at": "2026-12-01T00:46:27+00:00"
   },
   "google": {
    "ok": null,
    "note": "facoltativo: mancano GOOGLE_API_KEY / GOOGLE_CX",
-   "at": "2026-11-30T23:43:01+00:00"
+   "at": "2026-12-01T00:46:27+00:00"
   }
  }
 }
