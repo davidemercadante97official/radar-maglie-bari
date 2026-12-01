@@ -2714,16 +2714,16 @@
   }
  },
  "initialized": true,
- "last_run": "2026-12-01T00:43:56+00:00",
+ "last_run": "2026-12-01T02:57:14+00:00",
  "vinted": {
-  "cursor": 20
+  "cursor": 0
  },
  "wallapop": {
   "deep_done": true
  },
  "ebay": {
-  "last_call": 1796085836.1134617,
-  "cursor": 15,
+  "last_call": 1796093834.26911,
+  "cursor": 16,
   "started": true,
   "cat_version": 1
  }
