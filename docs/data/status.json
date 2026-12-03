@@ -1,99 +1,99 @@
 {
- "last_run": "2026-12-03T09:00:50+00:00",
- "seconds": 378.0,
- "new": 1,
- "sent": 1,
- "total": 2326,
+ "last_run": "2026-12-03T11:36:11+00:00",
+ "seconds": 337.4,
+ "new": 4,
+ "sent": 4,
+ "total": 2330,
  "sources": {
   "ebay": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T09:01:07+00:00"
+   "at": "2026-12-03T11:36:26+00:00"
   },
   "subito.it": {
    "ok": false,
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.subito.it/annunci-italia/vendita/usato/?q=maglia+bari&order=datedesc",
-   "at": "2026-12-03T09:01:07+00:00"
+   "at": "2026-12-03T11:36:26+00:00"
   },
   "vinted.it": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T09:02:21+00:00"
+   "at": "2026-12-03T11:37:49+00:00"
   },
   "vinted.fr": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T09:02:23+00:00"
+   "at": "2026-12-03T11:37:51+00:00"
   },
   "vinted.de": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T09:02:26+00:00"
+   "at": "2026-12-03T11:37:53+00:00"
   },
   "vinted.es": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T09:02:28+00:00"
+   "at": "2026-12-03T11:37:55+00:00"
   },
   "vinted.co.uk": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T09:02:30+00:00"
+   "at": "2026-12-03T11:37:58+00:00"
   },
   "wallapop": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T09:03:03+00:00"
+   "at": "2026-12-03T11:38:37+00:00"
   },
   "le7sorelle.it": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T09:03:12+00:00"
+   "at": "2026-12-03T11:38:47+00:00"
   },
   "first11shirts.com": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T09:03:20+00:00"
+   "at": "2026-12-03T11:38:55+00:00"
   },
   "cultkits.com": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T09:03:29+00:00"
+   "at": "2026-12-03T11:39:05+00:00"
   },
   "classicfootballkit.de": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T09:03:37+00:00"
+   "at": "2026-12-03T11:39:13+00:00"
   },
   "casualfootballshirts.co.uk": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T09:03:46+00:00"
+   "at": "2026-12-03T11:39:22+00:00"
   },
   "footballworldgs.it": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T09:03:50+00:00"
+   "at": "2026-12-03T11:39:32+00:00"
   },
   "store.sscalciobari.it": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T09:04:07+00:00"
+   "at": "2026-12-03T11:39:50+00:00"
   },
   "mws.com": {
-   "ok": true,
-   "note": "118 lotti nuovi controllati",
-   "at": "2026-12-03T09:05:58+00:00"
+   "ok": false,
+   "note": "HTTPError: 410 Client Error: Gone for url: https://mws.com/it/product/alerrandro-khYJ499oAE2T4T_mc5NMZw",
+   "at": "2026-12-03T11:40:37+00:00"
   },
   "memorabid.com": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T09:06:01+00:00"
+   "at": "2026-12-03T11:40:39+00:00"
   },
   "google": {
    "ok": null,
    "note": "facoltativo: mancano GOOGLE_API_KEY / GOOGLE_CX",
-   "at": "2026-12-03T09:06:01+00:00"
+   "at": "2026-12-03T11:40:39+00:00"
   }
  }
 }
