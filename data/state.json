@@ -2637,20 +2637,24 @@
    "127647": [
     "Maglia gara Ciofani Bari",
     "https://backend.memorabid.com/media/articles/82237/f7e0ca13-60d8-4181-8085-956c37594f1e.jpg?w=600"
+   ],
+   "148300": [
+    "Maglia gara Francesco Totti Grand Slam Padel Show Bari 2026 | Con VIP Pass",
+    "https://backend.memorabid.com/media/articles/97296/79e603ab-ad9b-4e63-8dec-bd628a3f3d61.jpg?w=600"
    ]
   }
  },
  "initialized": true,
- "last_run": "2026-12-07T00:03:48+00:00",
+ "last_run": "2026-12-07T01:33:18+00:00",
  "vinted": {
-  "cursor": 18
+  "cursor": 20
  },
  "wallapop": {
   "deep_done": true
  },
  "ebay": {
-  "last_call": 1796601828.6503463,
-  "cursor": 5,
+  "last_call": 1796607198.2758684,
+  "cursor": 6,
   "started": true,
   "cat_version": 1
  }
