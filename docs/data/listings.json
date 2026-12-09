@@ -1,5 +1,61 @@
 [
  {
+  "id": "vinted:11151007169",
+  "title": "Felpa bulldog curva nord Bari taglia XL col rosso, brand: Bulldog, condizioni: Ottime, taglia: XL, 50.00 €, 53.20 €",
+  "url": "https://www.vinted.it/items/11151007169-felpa-bulldog-curva-nord-bari-taglia-xl-col-rosso",
+  "price": 50.0,
+  "currency": "EUR",
+  "image": "https://images1.vinted.net/t/02_014a8_XrYqLEN3CrVQPPFyDsTjgh8j/310x430/bfe14d93.webp?s=2427c22a64350c1d484fbcededd030611bf5fa37",
+  "source": "vinted.it",
+  "kind": "marketplace",
+  "auction": false,
+  "location": "",
+  "available": true,
+  "first_seen": "2026-12-09T16:09:45+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
+  "section": "abbigliamento",
+  "tags": [],
+  "year": null,
+  "year_guess": false,
+  "keyword": null,
+  "price_eur": 50.0,
+  "price_specific": 1,
+  "price_basis": "pochi",
+  "price_ref": 36,
+  "price_comps": 79,
+  "price_rating": "caro",
+  "price_match": "confronto generico (simili specifici: 1)"
+ },
+ {
+  "id": "vinted:11151059643",
+  "title": "Bari 2005/06 completo, brand: Erreà, condizioni: Nuovo con cartellino, taglia: L, 220.00 €, 231.70 €",
+  "url": "https://www.vinted.it/items/11151059643-bari-200506-completo",
+  "price": 220.0,
+  "currency": "EUR",
+  "image": "https://images1.vinted.net/t/03_0000f_x1kwNCWqQMVdPBpHQK41UNwX/310x430/0f323444.webp?s=e7eaf714c4584c2695f987d6289c10dd768fb7f4",
+  "source": "vinted.it",
+  "kind": "marketplace",
+  "auction": false,
+  "location": "",
+  "available": true,
+  "first_seen": "2026-12-09T16:09:45+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
+  "section": "maglie",
+  "tags": [
+   "vintage"
+  ],
+  "year": 2005,
+  "year_guess": false,
+  "keyword": "bari errea",
+  "price_eur": 220.0,
+  "price_specific": 0,
+  "price_basis": "pochi",
+  "price_ref": 30,
+  "price_comps": 5,
+  "price_rating": "caro",
+  "price_match": "confronto generico"
+ },
+ {
   "id": "vinted:11150303896",
   "title": "Maillot Bari Kappa, brand: Kappa, condizioni: Nuovo senza cartellino, taglia: L, 65.00 €, 68.95 €",
   "url": "https://www.vinted.it/items/11150303896-maillot-bari-kappa",
@@ -12,7 +68,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-09T14:21:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -41,7 +97,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-09T14:21:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -70,7 +126,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-09T14:21:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -100,7 +156,7 @@
   "available": true,
   "category": "English Clubs > Football Shirts > Sports Memorabilia",
   "first_seen": "2026-12-09T12:17:21+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -156,7 +212,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-09T12:17:21+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -182,7 +238,7 @@
   "available": true,
   "category": "Trikots > Sammeln & Seltenes > Memorabilia > Sport > Fußball",
   "first_seen": "2026-12-09T04:45:53+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -212,7 +268,7 @@
   "available": true,
   "category": "T-Shirts > Men's Clothing > Clothing, Shoes & Accessories > Shirts > Men",
   "first_seen": "2026-12-09T04:45:53+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -242,7 +298,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-12-09T03:02:39+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -299,7 +355,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball > Fußball-Trikots",
   "first_seen": "2026-12-09T03:02:39+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -327,7 +383,7 @@
   "available": true,
   "category": "Italienische Vereine > Sport > Fußball > Ausländische Vereine > Fußball-Trikots",
   "first_seen": "2026-12-09T03:02:39+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -357,7 +413,7 @@
   "available": true,
   "category": "Clubs italiens > Sports, vacances > Football > Maillots > Clubs étrangers",
   "first_seen": "2026-12-09T03:02:39+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -387,7 +443,7 @@
   "available": true,
   "category": "Autres > Sports, vacances > Football > Maillots",
   "first_seen": "2026-12-09T03:02:39+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -417,7 +473,7 @@
   "available": true,
   "category": "Clubes italianos > Deportes > Fútbol > Camisetas > Clubes internacionales",
   "first_seen": "2026-12-09T03:02:39+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -447,7 +503,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball > Fußball-Trikots",
   "first_seen": "2026-12-09T01:53:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -591,7 +647,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-08T21:04:28+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -620,7 +676,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-08T20:01:29+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -677,7 +733,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-12-08T18:54:57+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn"
@@ -706,7 +762,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-08T17:52:52+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn"
@@ -736,7 +792,7 @@
   "available": true,
   "category": "Altro maglie da calcio > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-12-08T14:40:24+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -766,7 +822,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-08T14:40:24+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -794,7 +850,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-08T14:40:24+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -886,8 +942,8 @@
   "price_eur": 70.0,
   "price_specific": 2,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico (simili specifici: 2)"
  },
@@ -934,7 +990,7 @@
   "available": true,
   "category": "Italian Clubs > Sporting Goods > Football Shirts > Overseas Clubs",
   "first_seen": "2026-12-08T09:54:04+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -963,7 +1019,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-08T09:54:04+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -992,7 +1048,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-08T09:54:04+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -1021,7 +1077,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-08T09:54:04+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -1050,7 +1106,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-08T09:54:04+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -1079,7 +1135,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-08T09:54:04+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -1108,7 +1164,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-08T05:57:27+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -1169,7 +1225,7 @@
   "available": true,
   "category": "Otros > Deportes > Fútbol > Camisetas",
   "first_seen": "2026-12-07T23:00:15+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -1227,7 +1283,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-07T20:56:49+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -1256,7 +1312,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-07T20:56:49+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -1306,7 +1362,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-07T19:58:40+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -1366,7 +1422,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-07T18:25:40+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -1395,7 +1451,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-07T18:25:40+00:00",
-  "last_seen": "2026-12-09T00:19:05+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -1425,7 +1481,7 @@
   "available": true,
   "category": "Felpe > Abbigliamento > Abbigliamento e accessori > Abbigliamento sportivo > Uomo",
   "first_seen": "2026-12-07T17:17:31+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -1454,7 +1510,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-07T17:17:31+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -1483,7 +1539,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-07T17:17:31+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -1510,7 +1566,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-07T17:17:31+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -1519,8 +1575,8 @@
   "price_eur": 40.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -1537,7 +1593,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-07T16:08:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -1598,7 +1654,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-12-07T13:53:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -1656,7 +1712,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-07T13:53:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -1686,7 +1742,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-12-07T12:21:37+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -1715,7 +1771,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-07T12:21:37+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -1744,7 +1800,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-07T12:21:37+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -1802,7 +1858,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-07T11:12:09+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -1911,7 +1967,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-07T08:39:21+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -1921,7 +1977,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -2051,7 +2107,7 @@
   "available": true,
   "category": "Clubs italiens > Sports, vacances > Football > Maillots > Clubs étrangers",
   "first_seen": "2026-12-07T03:49:12+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -2060,8 +2116,8 @@
   "price_eur": 42.24,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -2079,7 +2135,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball > Fußball-Trikots",
   "first_seen": "2026-12-07T02:45:06+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -2109,7 +2165,7 @@
   "available": true,
   "category": "Autres > Sports, vacances > Football > Maillots",
   "first_seen": "2026-12-07T02:45:06+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -2138,7 +2194,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-07T01:33:18+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -2162,7 +2218,7 @@
   "available": true,
   "category": "Jerseys > Autographs-Original > Soccer > Sports Mem, Cards & Fan Shop",
   "first_seen": "2026-12-06T23:14:52+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -2184,7 +2240,7 @@
   "available": true,
   "category": "Otros > Deportes > Fútbol > Camisetas",
   "first_seen": "2026-12-06T22:18:49+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -2213,7 +2269,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-06T21:20:21+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -2240,7 +2296,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-06T18:14:58+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -2269,7 +2325,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-06T17:18:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -2296,7 +2352,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-06T16:19:31+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -2322,7 +2378,7 @@
   "available": true,
   "category": "Italian Clubs > Football Shirts > Sports Memorabilia > Overseas Clubs",
   "first_seen": "2026-12-06T13:36:01+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -2382,7 +2438,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-06T12:19:29+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -2414,7 +2470,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball > Fußball-Trikots",
   "first_seen": "2026-12-06T10:25:13+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -2443,7 +2499,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-06T10:25:13+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -2473,7 +2529,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-06T10:25:13+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -2575,7 +2631,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-06T09:22:09+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -2632,7 +2688,7 @@
   "available": true,
   "category": "Soccer-National Teams > Fan Apparel & Souvenirs > Sports Mem, Cards & Fan Shop",
   "first_seen": "2026-12-06T03:40:03+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -2690,7 +2746,7 @@
   "available": true,
   "category": "Soccer-National Teams > Fan Apparel & Souvenirs > Sports Mem, Cards & Fan Shop",
   "first_seen": "2026-12-06T03:40:03+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -2748,7 +2804,7 @@
   "available": true,
   "category": "Soccer-National Teams > Fan Apparel & Souvenirs > Sports Mem, Cards & Fan Shop",
   "first_seen": "2026-12-06T03:40:03+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -2806,7 +2862,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball > Fußball-Trikots",
   "first_seen": "2026-12-06T03:40:03+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -2836,7 +2892,7 @@
   "available": true,
   "category": "Other Football Shirts > Sporting Goods > Football Shirts",
   "first_seen": "2026-12-06T03:40:03+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -2866,7 +2922,7 @@
   "available": true,
   "category": "Other Football Shirts > Sporting Goods > Football Shirts",
   "first_seen": "2026-12-06T03:40:03+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -2896,7 +2952,7 @@
   "available": true,
   "category": "Other Football Shirts > Sporting Goods > Football Shirts",
   "first_seen": "2026-12-06T03:40:03+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -2926,7 +2982,7 @@
   "available": true,
   "category": "Otros > Deportes > Fútbol > Camisetas",
   "first_seen": "2026-12-06T03:40:03+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -2954,7 +3010,7 @@
   "available": true,
   "category": "Autres > Sports, vacances > Football > Maillots",
   "first_seen": "2026-12-05T22:29:42+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -2983,7 +3039,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-05T20:45:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -3041,7 +3097,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-05T18:50:40+00:00",
-  "last_seen": "2026-12-09T10:43:01+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -3141,7 +3197,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-05T17:02:08+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -3170,7 +3226,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-05T17:02:08+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -3200,7 +3256,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-12-05T16:03:58+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn"
@@ -3224,7 +3280,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-05T16:03:58+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -3281,7 +3337,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-05T15:13:17+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -3311,7 +3367,7 @@
   "available": true,
   "category": "Soccer-International Clubs > Fan Apparel & Souvenirs > Sports Mem, Cards & Fan Shop",
   "first_seen": "2026-12-05T13:20:37+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -3521,7 +3577,7 @@
   "available": true,
   "category": "Soccer-National Teams > Fan Apparel & Souvenirs > Sports Mem, Cards & Fan Shop",
   "first_seen": "2026-12-05T10:08:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -3578,7 +3634,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-05T10:08:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -3654,7 +3710,7 @@
   "available": true,
   "category": "Soccer-National Teams > Fan Apparel & Souvenirs > Sports Mem, Cards & Fan Shop",
   "first_seen": "2026-12-05T09:07:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -3712,7 +3768,7 @@
   "available": true,
   "category": "Autres > Sports, vacances > Football > Maillots",
   "first_seen": "2026-12-05T04:44:01+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -3742,7 +3798,7 @@
   "available": true,
   "category": "Clubes italianos > Deportes > Fútbol > Camisetas > Clubes internacionales",
   "first_seen": "2026-12-05T04:44:01+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -3771,7 +3827,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-04T21:47:22+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -3829,7 +3885,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-04T17:42:50+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -3885,7 +3941,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-04T17:42:50+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -3914,7 +3970,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-04T17:42:50+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -3943,7 +3999,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-04T17:42:50+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -3972,7 +4028,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-04T16:32:06+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -3999,7 +4055,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-04T16:32:06+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -4026,7 +4082,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-04T16:32:06+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -4053,7 +4109,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-04T16:32:06+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -4110,7 +4166,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-04T15:27:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -4137,7 +4193,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-04T15:27:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -4164,7 +4220,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-04T14:13:50+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -4174,7 +4230,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -4276,7 +4332,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-04T12:53:19+00:00",
-  "last_seen": "2026-12-09T01:53:36+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -4424,7 +4480,7 @@
   "available": true,
   "category": "Shorts & Hosen > Sport > Fußball > Bekleidung",
   "first_seen": "2026-12-04T00:03:26+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -4481,7 +4537,7 @@
   "available": true,
   "category": "Fußball-Fanshop > Sport > Fußball",
   "first_seen": "2026-12-03T20:16:51+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -4511,7 +4567,7 @@
   "available": true,
   "category": "Other Overseas Clubs > Football Shirts > Sports Memorabilia > Overseas Clubs",
   "first_seen": "2026-12-03T20:16:51+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -4538,7 +4594,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-03T20:16:51+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -4655,7 +4711,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-12-03T16:09:56+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -4767,7 +4823,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-03T16:09:56+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -4796,7 +4852,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-03T16:09:56+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -4805,8 +4861,8 @@
   "price_eur": 49.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -4823,7 +4879,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-03T13:41:16+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -4852,7 +4908,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-03T13:41:16+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -4881,7 +4937,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-03T13:41:16+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -4936,7 +4992,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-03T11:36:11+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -4966,7 +5022,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-03T11:36:11+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -4994,7 +5050,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-03T11:36:11+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -5023,7 +5079,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-03T11:36:11+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -5053,7 +5109,7 @@
   "available": true,
   "category": "Italian Clubs > Sporting Goods > Football Shirts > Overseas Clubs",
   "first_seen": "2026-12-03T09:00:50+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -5598,7 +5654,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -5616,7 +5672,7 @@
   "available": true,
   "category": "Italian Clubs > Sporting Goods > Football Shirts > Overseas Clubs",
   "first_seen": "2026-12-03T03:48:29+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -5851,7 +5907,7 @@
   "available": true,
   "category": "Felpe > Abbigliamento > Abbigliamento e accessori > Abbigliamento sportivo > Uomo",
   "first_seen": "2026-12-03T01:01:30+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -5992,7 +6048,7 @@
   "available": true,
   "category": "Italian Clubs > Sporting Goods > Football Shirts > Overseas Clubs",
   "first_seen": "2026-12-02T18:57:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -6430,7 +6486,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-02T16:58:50+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -6459,7 +6515,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-02T16:58:50+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -6488,7 +6544,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-02T16:58:50+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -6517,7 +6573,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-02T16:58:50+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -6546,7 +6602,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-02T16:58:50+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -6576,7 +6632,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-02T14:51:57+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -6686,7 +6742,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-02T14:51:57+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -6715,7 +6771,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-02T14:51:57+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -6762,7 +6818,7 @@
   "id": "vinted:9581966331",
   "title": "Bari XL Bellomo 10 BNWT, brand: Kappa, condition: New with tags, size: XL, 45.00 £, 47.95 £",
   "url": "https://www.vinted.co.uk/items/9581966331-bari-xl-bellomo-10-bnwt",
-  "price": 45.0,
+  "price": 38.0,
   "currency": "GBP",
   "image": "https://images1.vinted.net/t/06_020d1_YjnKNrgNR9Fkp7oEpUnnMBAB/310x430/8b1c1502.webp?s=78fcbc5e8a77c9b6398bb6dd190ee6898c06829a",
   "source": "vinted.co.uk",
@@ -6771,7 +6827,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-02T14:51:57+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -6779,12 +6835,13 @@
   "year": 2020,
   "year_guess": true,
   "keyword": "bari kappa",
-  "price_eur": 52.65,
+  "price_eur": 44.46,
+  "old_price": 45.0,
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 63,
   "price_comps": 333,
-  "price_rating": "in_linea",
+  "price_rating": "buono",
   "price_match": "confronto generico"
  },
  {
@@ -6800,7 +6857,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-02T14:51:57+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -6827,7 +6884,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-02T12:22:35+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -6854,7 +6911,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-02T10:10:16+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -6863,8 +6920,8 @@
   "price_eur": 49.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -6968,7 +7025,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-02T10:10:16+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -6977,8 +7034,8 @@
   "price_eur": 49.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -7024,7 +7081,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-02T10:10:16+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -7033,8 +7090,8 @@
   "price_eur": 49.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -7208,7 +7265,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-01T14:53:24+00:00",
-  "last_seen": "2026-12-09T01:53:36+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -7218,7 +7275,11 @@
   "keyword": "bari tele",
   "price_eur": 30.0,
   "price_specific": 0,
-  "price_rating": "nessun_confronto"
+  "price_basis": "pochi",
+  "price_ref": 150,
+  "price_comps": 5,
+  "price_rating": "buono",
+  "price_match": "confronto generico"
  },
  {
   "id": "vinted:11046091990",
@@ -7233,7 +7294,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-01T14:53:24+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -7263,7 +7324,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-12-01T12:43:22+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -7583,7 +7644,7 @@
   "available": true,
   "category": "Soccer-International Clubs > Fan Apparel & Souvenirs > Sports Mem, Cards & Fan Shop",
   "first_seen": "2026-11-30T18:25:29+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -7729,7 +7790,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-30T16:05:56+00:00",
-  "last_seen": "2026-12-09T08:49:31+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -7875,7 +7936,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-30T14:59:23+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -7953,7 +8014,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball > Fußball-Trikots",
   "first_seen": "2026-11-30T13:54:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -7983,7 +8044,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball > Fußball-Trikots",
   "first_seen": "2026-11-30T13:54:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8013,7 +8074,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball",
   "first_seen": "2026-11-30T13:54:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8043,7 +8104,7 @@
   "available": true,
   "category": "Other Teams > Sporting Goods > Football > Shorts",
   "first_seen": "2026-11-30T13:54:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8074,7 +8135,7 @@
   "available": true,
   "category": "Other Football > Sporting Goods > Football",
   "first_seen": "2026-11-30T13:54:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8105,7 +8166,7 @@
   "available": true,
   "category": "Other Football Shirts > Sporting Goods > Football Shirts",
   "first_seen": "2026-11-30T13:54:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -8153,7 +8214,7 @@
   "available": true,
   "category": "Other Football Shirts > Sporting Goods > Football Shirts",
   "first_seen": "2026-11-30T13:54:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8184,7 +8245,7 @@
   "available": true,
   "category": "Other Football Shirts > Sporting Goods > Football Shirts",
   "first_seen": "2026-11-30T13:54:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8215,7 +8276,7 @@
   "available": true,
   "category": "Other Football > Sporting Goods > Football",
   "first_seen": "2026-11-30T13:54:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8263,7 +8324,7 @@
   "available": true,
   "category": "Other Football > Sporting Goods > Football",
   "first_seen": "2026-11-30T13:54:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8311,7 +8372,7 @@
   "available": true,
   "category": "Football > Objets de collection sports > Sports, vacances",
   "first_seen": "2026-11-30T13:54:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8512,7 +8573,7 @@
   "available": true,
   "category": "Italian Clubs > Sporting Goods > Football Shirts > Overseas Clubs",
   "first_seen": "2026-11-30T06:52:12+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "match_worn"
@@ -8564,7 +8625,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball > Fußball-Trikots",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -8594,7 +8655,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball > Fußball-Trikots",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8624,7 +8685,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8654,7 +8715,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8684,7 +8745,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball > Fußball-Trikots",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -8714,7 +8775,7 @@
   "available": true,
   "category": "Shorts & Hosen > Sport > Fußball > Bekleidung",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -8744,7 +8805,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball > Fußball-Trikots",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8774,7 +8835,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball > Fußball-Trikots",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8804,7 +8865,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8834,7 +8895,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball > Fußball-Trikots",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8864,7 +8925,7 @@
   "available": true,
   "category": "Other Football > Sporting Goods > Football",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8895,7 +8956,7 @@
   "available": true,
   "category": "Other Football Shirts > Sporting Goods > Football Shirts",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8926,7 +8987,7 @@
   "available": true,
   "category": "Other Football > Sporting Goods > Football",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -8974,7 +9035,7 @@
   "available": true,
   "category": "Other Football Shirts > Sporting Goods > Football Shirts",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -9005,7 +9066,7 @@
   "available": true,
   "category": "Other Football Shirts > Sporting Goods > Football Shirts",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -9063,7 +9124,7 @@
   "available": true,
   "category": "Other Football > Sporting Goods > Football",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -9094,7 +9155,7 @@
   "available": true,
   "category": "Other Football Shirts > Sporting Goods > Football Shirts",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -9125,7 +9186,7 @@
   "available": true,
   "category": "Other Football Shirts > Sporting Goods > Football Shirts",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -9156,7 +9217,7 @@
   "available": true,
   "category": "Other Football > Sporting Goods > Football",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -9204,7 +9265,7 @@
   "available": true,
   "category": "Other Football > Sporting Goods > Football",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -9235,7 +9296,7 @@
   "available": true,
   "category": "Other Football > Sporting Goods > Football",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -9266,7 +9327,7 @@
   "available": true,
   "category": "Autres > Sports, vacances > Football > Maillots",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -9294,7 +9355,7 @@
   "available": true,
   "category": "Autres > Sports, vacances > Football > Maillots",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -9324,7 +9385,7 @@
   "available": true,
   "category": "Autres > Sports, vacances > Football > Maillots",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -9354,7 +9415,7 @@
   "available": true,
   "category": "Autres > Sports, vacances > Football > Maillots",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -9384,7 +9445,7 @@
   "available": true,
   "category": "Football > Objets de collection sports > Sports, vacances",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -9414,7 +9475,7 @@
   "available": true,
   "category": "Football > Objets de collection sports > Sports, vacances",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -9504,7 +9565,7 @@
   "available": true,
   "category": "Otros > Deportes > Fútbol",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -9534,7 +9595,7 @@
   "available": true,
   "category": "Otros > Deportes > Fútbol > Camisetas",
   "first_seen": "2026-11-29T22:19:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -9639,7 +9700,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-29T19:19:26+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -9669,7 +9730,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-29T18:14:22+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -9700,7 +9761,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-29T18:14:22+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -9740,7 +9801,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -9758,7 +9819,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-29T16:18:51+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -9787,7 +9848,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-29T13:36:46+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -9845,7 +9906,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-29T13:36:46+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -9934,7 +9995,7 @@
   "available": true,
   "category": "Clubs italiens > Sports, vacances > Football > Maillots > Clubs étrangers",
   "first_seen": "2026-11-29T05:54:47+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn"
@@ -9964,7 +10025,7 @@
   "available": true,
   "category": "Clubes italianos > Deportes > Fútbol > Camisetas > Clubes internacionales",
   "first_seen": "2026-11-29T05:54:47+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "match_worn"
@@ -9994,7 +10055,7 @@
   "available": true,
   "category": "Clubes italianos > Deportes > Fútbol > Camisetas > Clubes internacionales",
   "first_seen": "2026-11-29T05:54:47+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -10228,7 +10289,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-28T16:25:09+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -10255,7 +10316,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-28T16:25:09+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -10749,7 +10810,7 @@
   "available": true,
   "category": "Clubs italiens > Sports, vacances > Football > Maillots > Clubs étrangers",
   "first_seen": "2026-11-28T03:25:28+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -10779,7 +10840,7 @@
   "available": true,
   "category": "Clubs italiens > Sports, vacances > Football > Maillots > Clubs étrangers",
   "first_seen": "2026-11-28T00:59:53+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -11028,7 +11089,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-27T13:30:33+00:00",
-  "last_seen": "2026-12-09T04:45:53+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -11057,7 +11118,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-27T13:30:33+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -11116,7 +11177,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-27T08:45:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -11265,7 +11326,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -11342,7 +11403,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-26T15:30:26+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -11478,7 +11539,7 @@
   "available": true,
   "category": "Italian Clubs > Sporting Goods > Football Shirts > Overseas Clubs",
   "first_seen": "2026-11-26T12:47:49+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -11535,7 +11596,7 @@
   "available": true,
   "category": "Italian Clubs > Sporting Goods > Football Shirts > Overseas Clubs",
   "first_seen": "2026-11-26T12:47:49+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -11593,7 +11654,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-26T09:31:25+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -11632,7 +11693,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -11949,7 +12010,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-25T16:46:41+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -12066,7 +12127,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-25T15:33:42+00:00",
-  "last_seen": "2026-12-09T04:45:53+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -12156,7 +12217,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-25T12:51:30+00:00",
-  "last_seen": "2026-12-08T22:10:18+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -12185,7 +12246,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-25T12:51:30+00:00",
-  "last_seen": "2026-12-08T23:14:48+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -12241,7 +12302,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-25T11:43:04+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -12892,7 +12953,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-25T10:43:24+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -13180,7 +13241,7 @@
   "available": true,
   "category": "Pantaloncini > Sport e viaggi > Calcio > Abbigliamento tecnico",
   "first_seen": "2026-11-24T23:44:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -13257,7 +13318,7 @@
   "available": true,
   "category": "Completi > Sport e viaggi > Calcio > Abbigliamento tecnico",
   "first_seen": "2026-11-24T19:57:56+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -13287,7 +13348,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-24T19:57:56+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -13345,7 +13406,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-24T18:53:35+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -13404,7 +13465,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-24T17:54:27+00:00",
-  "last_seen": "2026-12-09T03:02:39+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -13576,7 +13637,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-24T15:47:41+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -13634,7 +13695,7 @@
   "available": true,
   "category": "Italian Clubs > Sporting Goods > Football Shirts > Overseas Clubs",
   "first_seen": "2026-11-24T14:41:39+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -13692,7 +13753,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-24T13:32:28+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -13780,7 +13841,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-24T07:35:40+00:00",
-  "last_seen": "2026-12-09T03:02:39+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -14003,7 +14064,7 @@
   "available": true,
   "category": "Italian Clubs > Football Shirts > Sports Memorabilia > Overseas Clubs",
   "first_seen": "2026-11-23T20:30:13+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn"
@@ -14149,7 +14210,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-23T18:20:43+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -14238,7 +14299,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-23T14:59:21+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -14391,7 +14452,7 @@
   "available": true,
   "category": "Autres > Sports, vacances > Football > Maillots",
   "first_seen": "2026-11-23T11:16:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -14421,7 +14482,7 @@
   "available": true,
   "category": "Autres > Sports, vacances > Football > Maillots",
   "first_seen": "2026-11-23T11:16:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -14616,7 +14677,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-22T21:21:27+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -14678,7 +14739,7 @@
   "price_specific": 1,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico (simili specifici: 1)"
  },
@@ -14725,7 +14786,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-22T16:15:28+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -14779,7 +14840,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-22T12:17:11+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -14862,7 +14923,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-22T10:32:28+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -14891,7 +14952,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-22T10:32:28+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -14918,7 +14979,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-22T10:32:28+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -14973,7 +15034,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-22T10:32:28+00:00",
-  "last_seen": "2026-12-08T22:10:18+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -15060,7 +15121,7 @@
   "available": true,
   "category": "Soccer-International Clubs > Fan Apparel & Souvenirs > Sports Mem, Cards & Fan Shop",
   "first_seen": "2026-11-22T09:43:59+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -15209,7 +15270,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-22T08:46:38+00:00",
-  "last_seen": "2026-12-08T22:10:18+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -15465,7 +15526,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball > Fußball-Trikots",
   "first_seen": "2026-11-22T00:06:44+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -15496,7 +15557,7 @@
   "available": true,
   "category": "Shorts & Hosen > Sport > Fußball > Bekleidung",
   "first_seen": "2026-11-22T00:06:44+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -15544,7 +15605,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball",
   "first_seen": "2026-11-22T00:06:44+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -15575,7 +15636,7 @@
   "available": true,
   "category": "Other Teams > Sporting Goods > Football > Shorts",
   "first_seen": "2026-11-22T00:06:44+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -15682,7 +15743,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-21T20:26:03+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -15780,7 +15841,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -15850,7 +15911,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-21T16:17:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -15966,7 +16027,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-21T14:31:53+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -15995,7 +16056,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-21T14:31:53+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -16053,7 +16114,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-21T08:10:28+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -16138,7 +16199,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-21T06:57:59+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -16167,7 +16228,7 @@
   "available": true,
   "category": "Italian Clubs > Sporting Goods > Football Shirts > Overseas Clubs",
   "first_seen": "2026-11-20T22:29:12+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -16206,8 +16267,8 @@
   "price_eur": 80.0,
   "price_specific": 1,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico (simili specifici: 1)"
  },
@@ -16512,7 +16573,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-20T08:28:51+00:00",
-  "last_seen": "2026-12-09T03:02:39+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -16630,7 +16691,7 @@
   "available": true,
   "category": "Other Football Memorabilia > Football Memorabilia > Sports Memorabilia",
   "first_seen": "2026-11-20T01:43:59+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -16688,7 +16749,7 @@
   "available": true,
   "category": "Other Football Memorabilia > Football Memorabilia > Sports Memorabilia",
   "first_seen": "2026-11-20T01:43:59+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -16746,7 +16807,7 @@
   "available": true,
   "category": "Other Football Memorabilia > Football Memorabilia > Sports Memorabilia",
   "first_seen": "2026-11-20T01:43:59+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -16804,7 +16865,7 @@
   "available": true,
   "category": "Other Football Memorabilia > Football Memorabilia > Sports Memorabilia",
   "first_seen": "2026-11-20T01:43:59+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -16862,7 +16923,7 @@
   "available": true,
   "category": "Other Football Memorabilia > Football Memorabilia > Sports Memorabilia",
   "first_seen": "2026-11-20T01:43:59+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -17586,7 +17647,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-19T21:45:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -17815,7 +17876,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-19T15:28:35+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_issued",
@@ -17933,7 +17994,7 @@
   "available": true,
   "category": "Other Football > Sporting Goods > Football",
   "first_seen": "2026-11-19T01:59:19+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -17981,7 +18042,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball",
   "first_seen": "2026-11-19T00:40:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -18033,7 +18094,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball",
   "first_seen": "2026-11-19T00:40:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -18147,7 +18208,7 @@
   "available": true,
   "category": "Football > Objets de collection sports > Sports, vacances",
   "first_seen": "2026-11-19T00:40:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -18177,7 +18238,7 @@
   "available": true,
   "category": "Football > Objets de collection sports > Sports, vacances",
   "first_seen": "2026-11-19T00:40:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -19466,7 +19527,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-18T17:55:44+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -19496,7 +19557,7 @@
   "available": true,
   "category": "Accessori calcio > Sport e viaggi > Calcio",
   "first_seen": "2026-11-18T16:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -19543,7 +19604,7 @@
   "available": true,
   "category": "Accessori calcio > Sport e viaggi > Calcio",
   "first_seen": "2026-11-18T16:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -19600,7 +19661,7 @@
   "available": true,
   "category": "Accessori calcio > Sport e viaggi > Calcio",
   "first_seen": "2026-11-18T16:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -19656,7 +19717,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-18T16:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -20367,7 +20428,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-18T15:54:18+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -20970,7 +21031,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-18T13:49:31+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -21026,7 +21087,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-18T12:28:30+00:00",
-  "last_seen": "2026-12-08T22:10:18+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -21082,7 +21143,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-18T12:28:30+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -21260,7 +21321,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -21292,7 +21353,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -21351,7 +21412,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -21410,7 +21471,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -21464,7 +21525,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -21496,7 +21557,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -21550,7 +21611,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -21604,7 +21665,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -21636,7 +21697,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -21668,7 +21729,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -21760,7 +21821,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -21792,7 +21853,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -21824,7 +21885,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -21856,7 +21917,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -21915,7 +21976,7 @@
   "available": true,
   "category": "Accessori calcio > Sport e viaggi > Calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -21945,7 +22006,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -21977,7 +22038,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -22009,7 +22070,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -22105,7 +22166,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -22168,7 +22229,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -22200,7 +22261,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -22265,8 +22326,8 @@
   "old_price": 59.9,
   "price_specific": 1,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico (simili specifici: 1)"
  },
@@ -22284,7 +22345,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T09:24:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -22295,8 +22356,8 @@
   "old_price": 59.9,
   "price_specific": 1,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico (simili specifici: 1)"
  },
@@ -22325,7 +22386,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -24868,7 +24929,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T08:14:46+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -25140,7 +25201,7 @@
   "available": true,
   "category": "Squadre italiane > Sport e viaggi > Calcio > Maglie da calcio",
   "first_seen": "2026-11-18T08:14:46+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -25202,7 +25263,7 @@
   "available": true,
   "category": "Sonstige > Sport > Fußball",
   "first_seen": "2026-11-18T08:14:46+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -25233,7 +25294,7 @@
   "available": true,
   "category": "Other Football Shirts > Sporting Goods > Football Shirts",
   "first_seen": "2026-11-18T08:14:46+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -25264,7 +25325,7 @@
   "available": true,
   "category": "Autres > Sports, vacances > Football > Maillots",
   "first_seen": "2026-11-18T08:14:46+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -25295,7 +25356,7 @@
   "available": true,
   "category": "Clubes italianos > Deportes > Fútbol > Camisetas > Clubes internacionales",
   "first_seen": "2026-11-18T08:14:46+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -25350,7 +25411,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-17T16:56:56+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -25433,7 +25494,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-17T13:57:28+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -25661,7 +25722,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-17T08:18:35+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -25690,7 +25751,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-17T06:47:59+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -25749,7 +25810,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-16T22:29:35+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -25838,7 +25899,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-16T20:33:54+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -25867,7 +25928,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-16T19:41:58+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -25982,7 +26043,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-16T17:33:28+00:00",
-  "last_seen": "2026-12-09T04:45:53+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -26011,7 +26072,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-16T16:15:05+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -26072,7 +26133,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-16T16:15:05+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -26101,7 +26162,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-16T16:15:05+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -26159,7 +26220,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-16T16:15:05+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -26188,7 +26249,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-16T16:15:05+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -26283,7 +26344,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -26398,8 +26459,8 @@
   "price_eur": 55.0,
   "price_specific": 1,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico (simili specifici: 1)"
  },
@@ -26416,7 +26477,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-16T10:02:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -26447,7 +26508,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-16T10:02:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -26458,8 +26519,8 @@
   "old_price": 69.81,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -26476,7 +26537,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-16T10:02:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -26507,7 +26568,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-16T10:02:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -26565,7 +26626,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-16T10:02:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -26613,7 +26674,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-16T10:02:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -26672,7 +26733,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-16T07:21:27+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -26724,7 +26785,7 @@
   "location": "UA",
   "available": true,
   "first_seen": "2026-11-16T02:52:16+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -26755,7 +26816,7 @@
   "location": "UA",
   "available": true,
   "first_seen": "2026-11-16T02:52:16+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -26813,7 +26874,7 @@
   "location": "UA",
   "available": true,
   "first_seen": "2026-11-16T02:52:16+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -26844,7 +26905,7 @@
   "location": "UA",
   "available": true,
   "first_seen": "2026-11-16T01:56:39+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -26902,7 +26963,7 @@
   "location": "UA",
   "available": true,
   "first_seen": "2026-11-16T00:18:30+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -26982,7 +27043,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-15T21:51:41+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -27011,7 +27072,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-15T21:51:41+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -27064,7 +27125,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-15T21:51:41+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -27121,7 +27182,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-15T18:58:02+00:00",
-  "last_seen": "2026-12-09T03:02:39+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -27150,7 +27211,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-15T18:58:02+00:00",
-  "last_seen": "2026-12-09T03:02:39+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -27235,7 +27296,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-15T16:53:13+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -27292,7 +27353,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-15T16:10:01+00:00",
-  "last_seen": "2026-12-08T22:10:18+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -27438,7 +27499,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-15T11:13:22+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -27525,7 +27586,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-15T11:13:22+00:00",
-  "last_seen": "2026-12-09T03:02:39+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -27636,7 +27697,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-15T05:23:56+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -27667,7 +27728,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-15T05:23:56+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -27698,7 +27759,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-15T05:23:56+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -27729,7 +27790,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-15T05:23:56+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -27760,7 +27821,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-15T05:23:56+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -27791,7 +27852,7 @@
   "location": "US",
   "available": true,
   "first_seen": "2026-11-14T23:16:48+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -27822,7 +27883,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-14T21:48:57+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -27870,7 +27931,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-14T21:48:57+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -28105,7 +28166,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-14T14:26:01+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -28604,7 +28665,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-14T09:27:36+00:00",
-  "last_seen": "2026-12-09T03:02:39+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -28633,7 +28694,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-14T06:32:28+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -28664,7 +28725,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-14T06:32:28+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -29065,7 +29126,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-13T16:54:49+00:00",
-  "last_seen": "2026-12-09T03:02:39+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -29607,7 +29668,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-13T12:55:30+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "match_worn"
@@ -29638,7 +29699,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-13T12:55:30+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -30612,7 +30673,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -30689,7 +30750,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-13T06:43:03+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -30720,7 +30781,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-13T06:43:03+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -33441,7 +33502,11 @@
   "seed": true,
   "price_eur": 20.0,
   "price_specific": 0,
-  "price_rating": "nessun_confronto"
+  "price_basis": "pochi",
+  "price_ref": 150,
+  "price_comps": 5,
+  "price_rating": "buono",
+  "price_match": "confronto generico"
  },
  {
   "id": "vinted:10058043416",
@@ -34346,8 +34411,8 @@
   "price_eur": 60.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -34709,7 +34774,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -34823,7 +34888,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -34903,7 +34968,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -35937,8 +36002,8 @@
   "price_eur": 49.0,
   "price_specific": 1,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico (simili specifici: 1)"
  },
@@ -35996,7 +36061,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -36137,7 +36202,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -36164,8 +36229,8 @@
   "price_eur": 55.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -36193,7 +36258,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -36563,7 +36628,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -36647,7 +36712,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -36821,7 +36886,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -36937,7 +37002,11 @@
   "seed": true,
   "price_eur": 18.0,
   "price_specific": 0,
-  "price_rating": "nessun_confronto"
+  "price_basis": "pochi",
+  "price_ref": 150,
+  "price_comps": 5,
+  "price_rating": "buono",
+  "price_match": "confronto generico"
  },
  {
   "id": "vinted:7794907755",
@@ -38662,7 +38731,7 @@
   "price_specific": 1,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico (simili specifici: 1)"
  },
@@ -38689,8 +38758,8 @@
   "price_eur": 40.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -38773,8 +38842,8 @@
   "price_eur": 44.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -38944,8 +39013,8 @@
   "price_eur": 44.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -38973,7 +39042,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -39026,8 +39095,8 @@
   "price_eur": 44.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -40525,8 +40594,8 @@
   "price_eur": 50.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -40581,8 +40650,8 @@
   "price_eur": 100.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -40963,7 +41032,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T23:15:09+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -40995,7 +41064,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T23:15:09+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -41243,7 +41312,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T23:15:09+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -41275,7 +41344,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T23:15:09+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -41334,7 +41403,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T23:15:09+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -41409,7 +41478,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -41625,7 +41694,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -41685,7 +41754,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -41716,7 +41785,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -41748,7 +41817,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -41780,7 +41849,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -41812,7 +41881,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn"
@@ -41843,7 +41912,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn"
@@ -41891,7 +41960,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -41922,7 +41991,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -41951,7 +42020,7 @@
   "location": "ES",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -42012,7 +42081,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -42044,7 +42113,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -42226,7 +42295,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -42257,7 +42326,7 @@
   "location": "UA",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -42316,7 +42385,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -42349,7 +42418,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -42407,7 +42476,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -42439,7 +42508,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -42470,7 +42539,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -42501,7 +42570,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -42532,7 +42601,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -42580,7 +42649,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -42673,7 +42742,7 @@
   "location": "JP",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -42705,7 +42774,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn"
@@ -42736,7 +42805,7 @@
   "location": "UA",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -42795,7 +42864,7 @@
   "location": "UA",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -42827,7 +42896,7 @@
   "location": "UA",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -42859,7 +42928,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -42890,7 +42959,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -42922,7 +42991,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -42954,7 +43023,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -42986,7 +43055,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -43035,7 +43104,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -43156,7 +43225,7 @@
   "location": "US",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -43188,7 +43257,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -43278,7 +43347,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn"
@@ -43342,7 +43411,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -43406,7 +43475,7 @@
   "location": "JP",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -43500,7 +43569,7 @@
   "location": "CO",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -43554,7 +43623,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -43586,7 +43655,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_issued",
@@ -43619,7 +43688,7 @@
   "location": "US",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -43683,7 +43752,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -43711,7 +43780,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -43741,7 +43810,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -43877,7 +43946,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -44167,7 +44236,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -44735,7 +44804,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -44938,7 +45007,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -45172,7 +45241,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -45203,7 +45272,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "match_worn"
@@ -45877,7 +45946,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "match_worn",
@@ -45999,7 +46068,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -46155,7 +46224,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -46552,7 +46621,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -47020,7 +47089,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -47760,7 +47829,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -47771,8 +47840,8 @@
   "category": "Accessori calcio > Sport e viaggi > Calcio",
   "price_specific": 1,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico (simili specifici: 1)"
  },
@@ -47789,7 +47858,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -47821,7 +47890,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -47832,8 +47901,8 @@
   "category": "Felpe > Sport e viaggi > Calcio > Abbigliamento tecnico",
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -47850,7 +47919,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -47912,7 +47981,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -47923,8 +47992,8 @@
   "category": "Felpe > Abbigliamento > Abbigliamento e accessori > Abbigliamento sportivo > Uomo",
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -47941,7 +48010,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -47973,7 +48042,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -48003,7 +48072,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -48035,7 +48104,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48067,7 +48136,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48099,7 +48168,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48131,7 +48200,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48163,7 +48232,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48195,7 +48264,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48244,7 +48313,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48293,7 +48362,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48325,7 +48394,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48384,7 +48453,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48443,7 +48512,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48502,7 +48571,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48561,7 +48630,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48593,7 +48662,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48625,7 +48694,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48657,7 +48726,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -48689,7 +48758,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -48720,7 +48789,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -48751,7 +48820,7 @@
   "location": "CA",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -48783,7 +48852,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -48812,7 +48881,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -48841,7 +48910,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -48870,7 +48939,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "match_worn"
@@ -48901,7 +48970,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "match_worn"
@@ -48932,7 +49001,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -48964,7 +49033,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -48995,7 +49064,7 @@
   "location": "PL",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -49024,7 +49093,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -49036,8 +49105,8 @@
   "category": "Altro > Collezionismo > Calcio > Collezionismo sportivo",
   "price_specific": 1,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico (simili specifici: 1)"
  },
@@ -49054,7 +49123,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -49085,7 +49154,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -49116,7 +49185,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -49147,7 +49216,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -49210,7 +49279,7 @@
   "location": "DE",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -49241,7 +49310,7 @@
   "location": "UA",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -50016,7 +50085,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -50048,7 +50117,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T12:17:21+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -50080,7 +50149,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -50142,7 +50211,7 @@
   "location": "DE",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -50173,7 +50242,7 @@
   "location": "DE",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -50204,7 +50273,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -50236,7 +50305,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -50268,7 +50337,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -50330,7 +50399,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -50362,7 +50431,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -50394,7 +50463,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -50458,7 +50527,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -50490,7 +50559,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -50522,7 +50591,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -50554,7 +50623,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -50584,7 +50653,7 @@
   "location": "DE",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -50770,7 +50839,7 @@
   "location": "UA",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -50893,7 +50962,7 @@
   "location": "JP",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -51661,7 +51730,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -51800,7 +51869,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -51888,7 +51957,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn"
@@ -51951,7 +52020,7 @@
   "location": "UA",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -52010,7 +52079,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "match_worn"
@@ -52042,7 +52111,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "match_worn"
@@ -52074,7 +52143,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "match_worn"
@@ -52201,7 +52270,7 @@
   "location": "GB",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -52358,7 +52427,7 @@
   "location": "FR",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -52389,7 +52458,7 @@
   "location": "FR",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -52420,7 +52489,7 @@
   "location": "ES",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -52639,7 +52708,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -52669,7 +52738,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -52874,7 +52943,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -52998,7 +53067,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -53562,7 +53631,7 @@
   "location": "ES",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -53657,7 +53726,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -53688,7 +53757,7 @@
   "location": "IT",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -53719,7 +53788,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-08T22:10:18+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -53946,7 +54015,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T03:02:39+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -54213,7 +54282,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-08T22:10:18+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -54274,7 +54343,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T03:02:39+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -54364,7 +54433,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-09T03:02:39+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -54454,7 +54523,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-06T18:14:58+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -54512,7 +54581,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T22:46:55+00:00",
-  "last_seen": "2026-12-05T19:51:58+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -54553,7 +54622,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -55145,8 +55214,8 @@
   "price_eur": 85.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -55174,7 +55243,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -55221,7 +55290,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T22:27:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -55593,7 +55662,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -55678,8 +55747,8 @@
   "price_eur": 69.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -56845,8 +56914,8 @@
   "price_eur": 70.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -57017,8 +57086,8 @@
   "price_eur": 65.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -57528,8 +57597,8 @@
   "price_eur": 39.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -58310,7 +58379,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -58930,7 +58999,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -59360,8 +59429,8 @@
   "price_eur": 45.0,
   "price_specific": 1,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico (simili specifici: 1)"
  },
@@ -59673,7 +59742,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -62119,8 +62188,8 @@
   "price_eur": 60.0,
   "price_specific": 1,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico (simili specifici: 1)"
  },
@@ -62358,7 +62427,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -63554,7 +63623,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T22:27:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -63580,7 +63649,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T22:27:10+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -63592,7 +63661,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -64627,7 +64696,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -64895,7 +64964,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -65573,7 +65642,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -67691,8 +67760,8 @@
   "price_eur": 49.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -67978,7 +68047,7 @@
   "price_specific": 1,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico (simili specifici: 1)"
  },
@@ -68825,8 +68894,8 @@
   "price_eur": 200.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -69028,7 +69097,11 @@
   "seed": true,
   "price_eur": 479.0,
   "price_specific": 0,
-  "price_rating": "nessun_confronto"
+  "price_basis": "pochi",
+  "price_ref": 30,
+  "price_comps": 5,
+  "price_rating": "caro",
+  "price_match": "confronto generico"
  },
  {
   "id": "vinted:6637051957",
@@ -69685,8 +69758,8 @@
   "price_eur": 60.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -69816,7 +69889,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T21:58:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -70020,7 +70093,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -70037,7 +70110,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T21:58:36+00:00",
-  "last_seen": "2026-12-09T03:02:39+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -70066,7 +70139,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T21:58:36+00:00",
-  "last_seen": "2026-12-09T03:02:39+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -70095,7 +70168,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T21:58:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -70152,7 +70225,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T21:58:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -70236,7 +70309,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T21:58:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -70263,7 +70336,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T21:58:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -70293,7 +70366,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T21:58:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -70320,7 +70393,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T21:58:36+00:00",
-  "last_seen": "2026-12-09T10:43:01+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -70348,7 +70421,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T21:58:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -70357,8 +70430,8 @@
   "price_eur": 50.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico"
  },
@@ -70375,7 +70448,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T21:58:36+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -70493,8 +70566,8 @@
   "price_eur": 49.0,
   "price_specific": 1,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico (simili specifici: 1)"
  },
@@ -70635,7 +70708,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -70716,7 +70789,7 @@
   "price_specific": 0,
   "price_basis": "pochi",
   "price_ref": 36,
-  "price_comps": 78,
+  "price_comps": 79,
   "price_rating": "buono",
   "price_match": "confronto generico"
  },
@@ -70771,8 +70844,8 @@
   "price_eur": 45.0,
   "price_specific": 0,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "in_linea",
   "price_match": "confronto generico"
  },
@@ -71744,7 +71817,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T19:48:17+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -71773,7 +71846,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T18:46:31+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -71858,7 +71931,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T16:55:23+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -71998,7 +72071,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T13:57:26+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -72056,7 +72129,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T13:57:26+00:00",
-  "last_seen": "2026-12-08T22:10:18+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -72085,7 +72158,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T13:57:26+00:00",
-  "last_seen": "2026-12-08T22:10:18+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -72218,7 +72291,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-12T09:29:25+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -72330,7 +72403,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T18:49:48+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -72388,7 +72461,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -72450,7 +72523,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -72481,7 +72554,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -72543,7 +72616,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -72572,7 +72645,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -72689,7 +72762,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_worn",
@@ -72721,7 +72794,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -72809,7 +72882,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [],
   "year": null,
@@ -72837,7 +72910,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -72891,7 +72964,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -72952,7 +73025,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -72982,7 +73055,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -73012,7 +73085,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -73042,7 +73115,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -73072,7 +73145,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -73184,7 +73257,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -73214,7 +73287,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -73245,7 +73318,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -73305,7 +73378,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -73420,7 +73493,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -73479,7 +73552,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -73776,8 +73849,8 @@
   "price_eur": 49.0,
   "price_specific": 1,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
   "price_match": "confronto generico (simili specifici: 1)"
  },
@@ -73824,7 +73897,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -74651,12 +74724,12 @@
   "price_eur": 100.0,
   "old_price": 120.0,
   "year_guess": false,
-  "price_specific": 0,
+  "price_specific": 1,
   "price_basis": "pochi",
-  "price_ref": 35,
-  "price_comps": 78,
+  "price_ref": 36,
+  "price_comps": 79,
   "price_rating": "caro",
-  "price_match": "confronto generico"
+  "price_match": "confronto generico (simili specifici: 1)"
  },
  {
   "id": "vinted:5787384619",
@@ -74671,7 +74744,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -74764,7 +74837,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -74839,7 +74912,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -74927,7 +75000,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -75044,7 +75117,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [],
   "year": null,
@@ -75072,7 +75145,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -75130,7 +75203,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -75191,7 +75264,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_issued"
@@ -75221,7 +75294,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -75278,7 +75351,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -75368,7 +75441,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -75482,7 +75555,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -75512,7 +75585,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -75542,7 +75615,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -75572,7 +75645,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -75602,7 +75675,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -75654,7 +75727,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -75701,7 +75774,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -75731,7 +75804,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -75762,7 +75835,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -75819,7 +75892,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -75935,7 +76008,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -75965,7 +76038,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -76022,7 +76095,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -76097,7 +76170,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -76157,7 +76230,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -76187,7 +76260,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "moderna"
@@ -76217,7 +76290,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -76277,7 +76350,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T12:17:21+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -76444,7 +76517,7 @@
   "location": "",
   "available": false,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -76474,7 +76547,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -76592,7 +76665,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -76709,7 +76782,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -76740,7 +76813,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -76828,7 +76901,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -76858,7 +76931,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -76905,7 +76978,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -76935,7 +77008,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "vintage"
@@ -76965,7 +77038,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -77027,7 +77100,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -77115,7 +77188,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "abbigliamento",
   "tags": [
    "vintage"
@@ -77146,7 +77219,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_issued",
@@ -77178,7 +77251,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "moderna"
@@ -77209,7 +77282,7 @@
   "location": "",
   "available": true,
   "first_seen": "2026-11-11T17:58:07+00:00",
-  "last_seen": "2026-12-09T14:21:10+00:00",
+  "last_seen": "2026-12-09T16:09:45+00:00",
   "section": "maglie",
   "tags": [
    "match_issued",
@@ -77433,7 +77506,11 @@
   "year_guess": false,
   "price_eur": 149.9,
   "price_specific": 0,
-  "price_rating": "nessun_confronto"
+  "price_basis": "pochi",
+  "price_ref": 30,
+  "price_comps": 5,
+  "price_rating": "caro",
+  "price_match": "confronto generico"
  },
  {
   "id": "footballworldgs.it:138422",
