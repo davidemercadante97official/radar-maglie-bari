@@ -208,6 +208,7 @@
    "4haLmdkEIEy6u1DgIrNtmw",
    "4hcrJw",
    "4i5zf63lCuQ",
+   "4kqderPm79AgQw",
    "4miKBNk4Tk6wH2j3bL83Jw",
    "4oS7sCTeu0y9BFey_A4bqg",
    "4ptdTg",
@@ -970,6 +971,7 @@
    "OP4KKl9ON0K84s59YJ8UUg",
    "OQj5Q1bfsku4Qri0CLJmag",
    "OQwuAxe1DkGzD8YyYFLR_g",
+   "OSHcjD8Wik2b8PH1lozS0g",
    "OT_aZmCxNUmFMGIUpfGHLg",
    "OVSFsHyYGE2vvQCl8sBjUQ",
    "OVVNT85Zb0KclfGOfY7uEA",
@@ -1290,7 +1292,6 @@
    "WcUiZ4VksT10G6A",
    "Wdd8YflXkSMIVefzZ6gfQ",
    "WiJA",
-   "WjdfVOK0QUaQkJOMdAIn3Q",
    "WlZufLoMgE255EnVB5NCOQ",
    "WlgoGJafyUeg5aAfOqgAfw",
    "WnCXSe4GhUCc1mjOuYQ37A",
@@ -1703,6 +1704,7 @@
    "g79bw",
    "g863_H9kbUyxwH3HgrF0Fg",
    "g9gu4mdwNUGIO0H_4zlwcA",
+   "gAf5ZaiIhU65YLi2lqFAOg",
    "gBA5310yIUCOvNZL2VnA5g",
    "gBX_y9LiUk6aaaSVSCUwbw",
    "gCFLVDOfaka00ZMDNpTFuQ",
@@ -2559,16 +2561,16 @@
   }
  },
  "initialized": true,
- "last_run": "2026-12-15T05:42:37+00:00",
+ "last_run": "2026-12-16T01:36:28+00:00",
  "vinted": {
-  "cursor": 12
+  "cursor": 14
  },
  "wallapop": {
   "deep_done": true
  },
  "ebay": {
-  "last_call": 1797313357.7125564,
-  "cursor": 14,
+  "last_call": 1797384988.4289782,
+  "cursor": 15,
   "started": true,
   "cat_version": 1
  }
