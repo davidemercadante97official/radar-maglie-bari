@@ -1,99 +1,99 @@
 {
- "last_run": "2026-12-16T21:34:36+00:00",
- "seconds": 304.3,
- "new": 9,
- "sent": 9,
- "total": 2680,
+ "last_run": "2026-12-17T01:56:53+00:00",
+ "seconds": 233.0,
+ "new": 3,
+ "sent": 3,
+ "total": 2683,
  "sources": {
   "ebay": {
    "ok": true,
    "note": "",
-   "at": "2026-12-16T21:34:51+00:00"
+   "at": "2026-12-17T01:57:07+00:00"
   },
   "subito.it": {
    "ok": false,
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.subito.it/annunci-italia/vendita/usato/?q=maglia+bari&order=datedesc",
-   "at": "2026-12-16T21:34:51+00:00"
+   "at": "2026-12-17T01:57:07+00:00"
   },
   "vinted.it": {
    "ok": true,
    "note": "",
-   "at": "2026-12-16T21:35:32+00:00"
+   "at": "2026-12-17T01:57:41+00:00"
   },
   "vinted.fr": {
    "ok": true,
    "note": "",
-   "at": "2026-12-16T21:35:34+00:00"
+   "at": "2026-12-17T01:57:59+00:00"
   },
   "vinted.de": {
    "ok": true,
    "note": "",
-   "at": "2026-12-16T21:35:36+00:00"
+   "at": "2026-12-17T01:58:14+00:00"
   },
   "vinted.es": {
    "ok": true,
    "note": "",
-   "at": "2026-12-16T21:35:37+00:00"
+   "at": "2026-12-17T01:58:15+00:00"
   },
   "vinted.co.uk": {
    "ok": true,
    "note": "",
-   "at": "2026-12-16T21:35:39+00:00"
+   "at": "2026-12-17T01:58:17+00:00"
   },
   "wallapop": {
    "ok": true,
    "note": "",
-   "at": "2026-12-16T21:36:18+00:00"
+   "at": "2026-12-17T01:58:52+00:00"
   },
   "le7sorelle.it": {
    "ok": true,
    "note": "",
-   "at": "2026-12-16T21:36:27+00:00"
+   "at": "2026-12-17T01:59:01+00:00"
   },
   "first11shirts.com": {
    "ok": true,
    "note": "",
-   "at": "2026-12-16T21:36:35+00:00"
+   "at": "2026-12-17T01:59:09+00:00"
   },
   "cultkits.com": {
    "ok": true,
    "note": "",
-   "at": "2026-12-16T21:36:43+00:00"
+   "at": "2026-12-17T01:59:16+00:00"
   },
   "classicfootballkit.de": {
    "ok": true,
    "note": "",
-   "at": "2026-12-16T21:36:53+00:00"
+   "at": "2026-12-17T01:59:24+00:00"
   },
   "casualfootballshirts.co.uk": {
    "ok": true,
    "note": "",
-   "at": "2026-12-16T21:37:01+00:00"
+   "at": "2026-12-17T01:59:33+00:00"
   },
   "footballworldgs.it": {
    "ok": true,
    "note": "",
-   "at": "2026-12-16T21:37:07+00:00"
+   "at": "2026-12-17T01:59:37+00:00"
   },
   "store.sscalciobari.it": {
-   "ok": true,
-   "note": "",
-   "at": "2026-12-16T21:37:25+00:00"
+   "ok": false,
+   "note": "SSLError: HTTPSConnectionPool(host='store.sscalciobari.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'store.sscalciobari.it'. (_ssl.c:1011)\"",
+   "at": "2026-12-17T01:59:37+00:00"
   },
   "mws.com": {
-   "ok": false,
-   "note": "HTTPError: 410 Client Error: Gone for url: https://mws.com/it/product/eyad-housa-o9e4LS6QrUe2cEZweojbgA",
-   "at": "2026-12-16T21:38:14+00:00"
+   "ok": true,
+   "note": "0 lotti nuovi controllati",
+   "at": "2026-12-17T01:59:39+00:00"
   },
   "memorabid.com": {
    "ok": true,
    "note": "",
-   "at": "2026-12-16T21:38:17+00:00"
+   "at": "2026-12-17T01:59:41+00:00"
   },
   "google": {
    "ok": null,
    "note": "facoltativo: mancano GOOGLE_API_KEY / GOOGLE_CX",
-   "at": "2026-12-16T21:38:17+00:00"
+   "at": "2026-12-17T01:59:41+00:00"
   }
  }
 }
