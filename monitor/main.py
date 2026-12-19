@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from . import config, notify, pricing
-from .matching import classify
+from .matching import classify, normalize
 from .net import session
 from .sources import auctions, marketplaces, shops
 
@@ -86,6 +86,24 @@ def kind_of(raw) -> str:
     return "shop"
 
 
+def text_of(x) -> str:
+    """Testo su cui decidere se tenere l'annuncio (su Vinted conta anche il marchio)."""
+    if x.get("source", "").startswith("vinted"):
+        return marketplaces.vinted_text(x["title"], x.get("brand", ""))
+    return x["title"]
+
+
+def check(x):
+    return classify(text_of(x), x.get("kind") or kind_of(x),
+                    strict=x.get("source", "").startswith("ebay"), category=x.get("category"))
+
+
+def relist_key(x):
+    """Stesso sito + stesso titolo + stesso prezzo = annuncio ripubblicato."""
+    title = " ".join(normalize(x["title"]).split())
+    return (x.get("source", ""), title, round(float(x["price"]), 2) if x.get("price") else None)
+
+
 def run(only=None, dry_run=False):
     listings = load(LISTINGS, [])
     state = load(STATE, {})
@@ -108,13 +126,13 @@ def run(only=None, dry_run=False):
             traceback.print_exc()
             ctx.fail(name, e)
 
-    new_items, old_found, seen_now = [], [], set()
+    new_items, old_found, relisted, seen_now = [], [], [], set()
+    known = {relist_key(x) for x in listings}
     for raw in raw_items:
         if not raw.get("title") or not raw.get("url"):
             continue
         kind = kind_of(raw)
-        info = classify(raw["title"], kind, strict=raw.get("source", "").startswith("ebay"),
-                        category=raw.get("category"))
+        info = check(raw)
         if not info:
             continue
         iid = raw["native_id"]
@@ -129,6 +147,9 @@ def run(only=None, dry_run=False):
                     cur["old_price"] = cur["price"]
                 cur["price"] = raw["price"]
             cur["available"] = raw.get("available", True)
+            cur["title"] = raw["title"].strip()   # es. titoli Vinted ripuliti
+            if raw.get("brand"):
+                cur["brand"] = raw["brand"]
             cur.update(info)            # se cambiano le regole, si aggiorna
             if raw.get("category"):
                 cur["category"] = raw["category"]
@@ -140,9 +161,19 @@ def run(only=None, dry_run=False):
             "kind": kind, "auction": bool(raw.get("auction")),
             "location": raw.get("location", ""), "available": raw.get("available", True),
             **({"category": raw["category"]} if raw.get("category") else {}),
+            **({"brand": raw["brand"]} if raw.get("brand") else {}),
             "first_seen": t, "last_seen": t, **info,
         }
         by_id[iid] = item
+        key = relist_key(item)
+        if key in known and not seed:
+            # stesso titolo e prezzo di un annuncio gia' visto sullo stesso sito:
+            # e' il venditore che lo ripubblica (o ne mette piu' copie). Va in
+            # dashboard, ma senza un altro messaggio.
+            item["seed"] = True
+            relisted.append(item)
+            continue
+        known.add(key)
         if seed or raw.get("backfill"):
             # archivio iniziale o annuncio vecchio trovato scavando nelle
             # pagine successive: in dashboard, ma senza notifica singola
@@ -153,14 +184,19 @@ def run(only=None, dry_run=False):
 
     # se le regole sono cambiate, toglie dall'archivio cio' che ora va scartato
     before = len(by_id)
-    by_id = {k: x for k, x in by_id.items()
-             if classify(x["title"], x.get("kind", ""), strict=x.get("source", "").startswith("ebay"),
-                         category=x.get("category"))}
+    for x in by_id.values():   # titoli Vinted salvati col vecchio formato
+        if x.get("source", "").startswith("vinted") and ":" in x["title"]:
+            title, brand = marketplaces.vinted_title(x["title"])
+            x["title"] = title
+            if brand and not x.get("brand"):
+                x["brand"] = brand
+    by_id = {k: x for k, x in by_id.items() if check(x)}
     if len(by_id) < before:
         print(f"Tolti dall'archivio con le regole nuove: {before - len(by_id)}")
     merged = sorted(by_id.values(), key=lambda x: x["first_seen"], reverse=True)[: config.MAX_STORED]
     pricing.rate_all(merged)   # giudizio prezzo: buono / in linea / caro
     print(f"\nNuovi annunci: {len(new_items)}  |  vecchi ritrovati: {len(old_found)}"
+          f"  |  ripubblicati (senza avviso): {len(relisted)}"
           f"  |  in archivio: {len(merged)}")
 
     # salva PRIMA di mandare i messaggi: se Telegram si blocca a meta', gli

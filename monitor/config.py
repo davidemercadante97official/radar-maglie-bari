@@ -117,6 +117,17 @@ EXCLUDE_WORDS = [
     # gadget/abbigliamento non da calcio
     r"\bcostume\b", r"\bpigiama\b", r"\bbody\b", r"\bbavaglin[oi]\b",
     r"\btutina\b",
+    # Vinted (ricerca molto larga): oggetti da collezione e lotti non di maglie.
+    # "Lotto 3 ..." = lotto di oggetti, non il marchio Lotto.
+    r"\blotto (?:di )?(?:[2-9]|1\d|20) (?!maglie|maglia|shirt|pantaloncini|tute)",
+    r"\bfrancoboll\w*\b", r"\bschede telefoniche\b", r"\baudiocassett\w*\b",
+    r"\bcassett[ae]\b", r"\bcalendari[oi]?\b", r"\briviste\b", r"\bsantin[oi]\b",
+    r"\bfiammiferi\b", r"\bricevut[ae]\b", r"\bfanzine\b", r"\bvolantin[oi]\b",
+    r"\bscatol\w*\b", r"\bportacarte\b", r"\bpiatt[oi]\b", r"\binfradito\b",
+    r"\bciabatt\w*\b", r"\bcuffi[ae]\b", r"\btelo\b", r"\bborsell[oi]\b",
+    r"\bcravatt?[ae]\b", r"\bstrass\b", r"\bcarte\b", r"\bscore 19\d\d\b",
+    # eBay: venditori che mettono "no Bari" nel titolo per farsi trovare
+    r"(?:^\s*|\bshirt |\bmaglia |\bmaillot )no bari\b",
 ]
 
 # Altre squadre dove "Bari" compare solo come zona (es. "Monopoli Bari").

@@ -77,6 +77,31 @@ EBAY_KEEP = [
 ]
 DROP += ["Lotto 3 Bottiglie Coca-Cola Edizione Limitata 2019/2020 (Bari, Roma, Pizza) - 330 ml"]
 
+# dicembre 2026: oggetti da collezione arrivati da Vinted, spam "no Bari" da eBay
+DROP += [
+    "Calendario 2027 Bari 1995/96 A4 plastificato – Igor Protti",
+    "Lotto 3 audiocassette vintage anni '70: Gianni Morandi, Nicola Di Bari",
+    "Lotto 5 francobolli 1951 Censimenti serie completa Fiera Bari",
+    "Lotto 8 Schede Telefoniche Telecom 1997 Giochi Bari",
+    "Titolo: Scatola portacarte / Set da gioco Vintage in legno \"I Bari\"",
+    "Infradito uomo Ssc Bari originali Kappa 40",
+    "Cuffia nike BARI FC 1909",
+    "No Bari No Match Worn Issue Shirt Jersey Vintage",
+    "COWANS #15 Aston Villa Maglia Shirt Jersey Shirt no Bari England",
+]
+# "Lotto" come marchio (non "lotto di") deve restare
+KEEP.update({
+    "felpa con zip tracksuite a.s. bari lotto 1999/00 taglia L vintage": ("abbigliamento", {"vintage"}),
+    "Maglia Allenamento Bari Lotto 99 2000": ("abbigliamento", set()),
+    "FC Bari Polo. Zeus. Series B. Representation. No BARI Jersey. Size M": ("abbigliamento", set()),
+})
+
+VINTED = [  # (alt della scheda, titolo atteso, da tenere?)
+    ("As bari, brand: adidas, condizioni: Ottime, taglia: XL, 249.00 €, 262.15 €", "As bari", True),
+    ("Felpa bimbo, brand: ssc bari, condizioni: Ottime, taglia: 8 anni, 10.00 €", "Felpa bimbo", True),
+    ("Camiseta arreglada, brand: Bari, condition: Very good, size: M, 5.00 €", "Camiseta arreglada", False),
+    ("Maglia Bari, Brand: Kappa, Condizioni: Ottime, Taglia: M, 20.00 €", "Maglia Bari", True),
+]
 
 def main():
     bad = 0
@@ -98,7 +123,14 @@ def main():
         if not classify(title, "marketplace", strict=True, category=cat):
             bad += 1
             print("EBAY KEEP FALLITO:", title)
-    n = len(KEEP) + len(DROP) + len(EBAY_DROP) + len(EBAY_KEEP)
+    from monitor.sources.marketplaces import vinted_title, vinted_text
+    for alt, want_title, keep in VINTED:
+        title, brand = vinted_title(alt)
+        ok = title == want_title and bool(classify(vinted_text(title, brand), "marketplace")) == keep
+        if not ok:
+            bad += 1
+            print("VINTED FALLITO:", alt, "->", title, brand)
+    n = len(KEEP) + len(DROP) + len(EBAY_DROP) + len(EBAY_KEEP) + len(VINTED)
     print(f"{n - bad}/{n} casi OK")
     raise SystemExit(1 if bad else 0)
 

@@ -63,14 +63,37 @@ VINTED_MAX_PAGES = 10   # Vinted non mostra oltre 10 pagine (960 annunci)
 VINTED_DEEP_PER_RUN = 2
 
 
+VINTED_FIELD = re.compile(r",\s*[A-Za-zÀ-ÿ][\wÀ-ÿ ]{1,20}:\s")
+VINTED_BRAND = re.compile(r",\s*(?:brand|marca|marque|marke|merk):\s*([^,]+)", re.I)
+# marchi da calcio (o il club stesso) che aiutano a riconoscere una maglia
+# quando il titolo dice solo "SSC Bari"; marchi di moda come "Bari" no.
+FOOTBALL_BRAND = re.compile(r"^(erre[aà]|kappa|lotto|adidas|nike|umbro|zeus|puma|pouchain|"
+                            r"le coq sportif|diadora|macron|erima|(as|ssc|fc|us) ?bari)", re.I)
+
+
+def vinted_title(alt):
+    """alt = "Titolo, brand: X, condizioni: Y, taglia: M, 28.00 €, ..."
+    (da dicembre 2026 Vinted scrive le etichette in minuscolo).
+    Ritorna (titolo pulito, marchio)."""
+    title = VINTED_FIELD.split(alt)[0].strip()
+    b = VINTED_BRAND.search(alt)
+    return title, (b.group(1).strip() if b else "")
+
+
+def vinted_text(title, brand):
+    """Testo da classificare: il titolo, piu' il marchio se e' da calcio."""
+    if brand and FOOTBALL_BRAND.match(brand) and brand.lower() not in title.lower():
+        return f"{title} {brand}"
+    return title
+
+
 def _vinted_page(ctx, domain, q, page):
     r = get(ctx.http, f"https://{domain}/catalog",
             params={"search_text": q, "order": "newest_first", "page": page})
     out = []
     for img, alt, iid in VINTED_CARD.findall(r.text):
         alt = html.unescape(alt)
-        # alt = "Titolo, Brand: X, Condizioni: Y, Taglia: M, 28.00 €, ..."
-        title = re.split(r",\s*[A-ZÉÄÖÜ][\wäöüéèà ]{1,20}:\s", alt)[0]
+        title, brand = vinted_title(alt)
         pm = re.search(r"(\d+[.,]\d{2})\s*(€|£|EUR)", alt)
         slug = re.search(r'href="(/items/%s-[^"?]*)' % iid, r.text)
         out.append({
@@ -79,6 +102,7 @@ def _vinted_page(ctx, domain, q, page):
             "price": to_float(pm.group(1)) if pm else None,
             "currency": "GBP" if domain.endswith(".co.uk") else "EUR",
             "image": img, "source": domain.replace("www.", ""),
+            **({"brand": brand} if brand else {}),
         })
     return out
 
@@ -100,11 +124,14 @@ def vinted(ctx):
     st["cursor"] = (i + VINTED_DEEP_PER_RUN) % len(searches)
     for domain in config.VINTED:
         name = domain.replace("www.", "")
-        try:
-            for d, q in searches:
-                if d != domain:
-                    continue
+        # una ricerca bloccata (403) non deve far perdere le altre dello stesso sito
+        done, errors = 0, []
+        for d, q in searches:
+            if d != domain:
+                continue
+            try:
                 out += _vinted_page(ctx, domain, q, 1)
+                done += 1
                 if (d, q) not in deep:
                     continue
                 for page in range(2, VINTED_MAX_PAGES + 1):
@@ -114,9 +141,14 @@ def vinted(ctx):
                     for x in got:
                         x["backfill"] = True
                     out += got
-            ctx.ok(name)
-        except Exception as e:
-            ctx.fail(name, e)
+            except Exception as e:
+                errors.append(e)
+        if errors and not done:
+            ctx.fail(name, errors[0])
+        else:
+            ctx.ok(name, f"{len(errors)} ricerche bloccate su {done + len(errors)}" if errors else "")
+            if errors:
+                print(f"[AVVISO] {name}: {len(errors)} ricerche bloccate su {done + len(errors)}")
     return out
 
 
