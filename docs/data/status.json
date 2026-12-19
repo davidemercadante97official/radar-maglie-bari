@@ -1,99 +1,99 @@
 {
- "last_run": "2026-12-19T02:43:49+00:00",
- "seconds": 178.3,
- "new": 0,
- "sent": 0,
- "total": 2723,
+ "last_run": "2026-12-19T08:40:47+00:00",
+ "seconds": 240.8,
+ "new": 4,
+ "sent": 4,
+ "total": 2727,
  "sources": {
   "ebay": {
    "ok": true,
    "note": "",
-   "at": "2026-12-19T02:44:03+00:00"
+   "at": "2026-12-19T08:41:02+00:00"
   },
   "subito.it": {
    "ok": false,
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.subito.it/annunci-italia/vendita/usato/?q=maglia+bari&order=datedesc",
-   "at": "2026-12-19T02:44:03+00:00"
+   "at": "2026-12-19T08:41:03+00:00"
   },
   "vinted.it": {
-   "ok": false,
-   "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.vinted.it/catalog?search_text=maglia+bari&order=newest_first&page=1",
-   "at": "2026-12-19T02:44:04+00:00"
+   "ok": true,
+   "note": "",
+   "at": "2026-12-19T08:41:44+00:00"
   },
   "vinted.fr": {
-   "ok": false,
-   "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.vinted.fr/catalog?search_text=maillot+bari&order=newest_first&page=1",
-   "at": "2026-12-19T02:44:04+00:00"
+   "ok": true,
+   "note": "",
+   "at": "2026-12-19T08:41:46+00:00"
   },
   "vinted.de": {
    "ok": false,
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.vinted.de/catalog?search_text=bari+trikot&order=newest_first&page=1",
-   "at": "2026-12-19T02:44:04+00:00"
+   "at": "2026-12-19T08:41:46+00:00"
   },
   "vinted.es": {
    "ok": false,
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.vinted.es/catalog?search_text=camiseta+bari&order=newest_first&page=1",
-   "at": "2026-12-19T02:44:04+00:00"
+   "at": "2026-12-19T08:41:46+00:00"
   },
   "vinted.co.uk": {
    "ok": false,
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.vinted.co.uk/catalog?search_text=bari+shirt&order=newest_first&page=1",
-   "at": "2026-12-19T02:44:04+00:00"
+   "at": "2026-12-19T08:41:46+00:00"
   },
   "wallapop": {
    "ok": false,
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://api.wallapop.com/api/v3/search?keywords=maglia+bari&order_by=newest&source=search_box&latitude=41.1171&longitude=16.8719",
-   "at": "2026-12-19T02:44:04+00:00"
+   "at": "2026-12-19T08:41:46+00:00"
   },
   "le7sorelle.it": {
    "ok": true,
    "note": "",
-   "at": "2026-12-19T02:44:13+00:00"
+   "at": "2026-12-19T08:41:56+00:00"
   },
   "first11shirts.com": {
    "ok": true,
    "note": "",
-   "at": "2026-12-19T02:44:21+00:00"
+   "at": "2026-12-19T08:42:04+00:00"
   },
   "cultkits.com": {
    "ok": true,
    "note": "",
-   "at": "2026-12-19T02:44:29+00:00"
+   "at": "2026-12-19T08:42:13+00:00"
   },
   "classicfootballkit.de": {
    "ok": true,
    "note": "",
-   "at": "2026-12-19T02:44:37+00:00"
+   "at": "2026-12-19T08:42:21+00:00"
   },
   "casualfootballshirts.co.uk": {
    "ok": true,
    "note": "",
-   "at": "2026-12-19T02:44:44+00:00"
+   "at": "2026-12-19T08:42:29+00:00"
   },
   "footballworldgs.it": {
    "ok": true,
    "note": "",
-   "at": "2026-12-19T02:44:49+00:00"
+   "at": "2026-12-19T08:42:36+00:00"
   },
   "store.sscalciobari.it": {
    "ok": true,
    "note": "",
-   "at": "2026-12-19T02:45:06+00:00"
+   "at": "2026-12-19T08:42:55+00:00"
   },
   "mws.com": {
    "ok": false,
    "note": "HTTPError: 410 Client Error: Gone for url: https://mws.com/it/product/javi-diaz-SxcTWtl-x0uvWwNO8edYTQ",
-   "at": "2026-12-19T02:45:08+00:00"
+   "at": "2026-12-19T08:42:57+00:00"
   },
   "memorabid.com": {
    "ok": true,
    "note": "",
-   "at": "2026-12-19T02:45:10+00:00"
+   "at": "2026-12-19T08:42:59+00:00"
   },
   "google": {
    "ok": null,
    "note": "facoltativo: mancano GOOGLE_API_KEY / GOOGLE_CX",
-   "at": "2026-12-19T02:45:10+00:00"
+   "at": "2026-12-19T08:42:59+00:00"
   }
  }
 }
