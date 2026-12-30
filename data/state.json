@@ -1794,20 +1794,32 @@
    "149242": [
     "Maglia indossata Achik Bari vs Pisa | Autografata con COA | Limited Edition",
     "https://backend.memorabid.com/media/articles/97635/9defd0b5-274c-444c-bb00-d7fe92a8bf7c.jpg?w=600"
+   ],
+   "151198": [
+    "Maglia indossata Maita Bari vs Pisa | Autografata con COA | Limited Edition",
+    "https://backend.memorabid.com/media/articles/99224/04598059-7eae-43f6-a4f6-fee069f15e38.jpg?w=600"
+   ],
+   "151134": [
+    "Maglia gara Sergeant Bari",
+    "https://backend.memorabid.com/media/articles/84567/9c73de95-a984-41b3-b94e-c969f92e8699.jpg?w=600"
+   ],
+   "151132": [
+    "Maglia gara Lamanna Bari ",
+    "https://backend.memorabid.com/media/articles/84568/74921de5-ee02-4b99-b926-d8740cbe7155.jpg?w=600"
    ]
   }
  },
  "initialized": true,
- "last_run": "2026-12-30T09:56:35+00:00",
+ "last_run": "2026-12-30T17:33:25+00:00",
  "vinted": {
-  "cursor": 2
+  "cursor": 4
  },
  "wallapop": {
   "deep_done": true
  },
  "ebay": {
-  "last_call": 1798624595.3724368,
-  "cursor": 3,
+  "last_call": 1798652005.3912115,
+  "cursor": 4,
   "started": true,
   "cat_version": 1
  }
